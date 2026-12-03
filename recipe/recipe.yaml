@@ -2,15 +2,15 @@ schema_version: 1
 
 context:
   name: sphinx_parser
-  version: "0.1.11"
+  version: "0.1.12"
 
 package:
   name: ${{ name|lower }}
   version: ${{ version }}
 
 source:
-  url: https://files.pythonhosted.org/packages/d7/b3/8ad3f5d0f02f5e1d1e742926ca5cf65f21aba994c019efcd3d0a27e300df/sphinx_parser-${{ version }}.tar.gz
-  sha256: 31f0f6b40f4b20eb49c2a57939d3bb69577d1302c81d6f36198998be6ae7a4a8
+  url: https://files.pythonhosted.org/packages/78/89/bb787926875688fb516bcb57221f83a11a1d9456b0ee47fe5431904bc562/sphinx_parser-${{ version }}.tar.gz
+  sha256: d64b22e27bf057230a31719e6044c149b0458a58aa841347f8aeea56f1c1830b
 
 build:
   number: 0
@@ -26,7 +26,7 @@ requirements:
   run:
     - python >=${{ python_min }}
     - numpy >=1.26.4,<2.6.0
-    - ase >=3.23.0,<3.30.0
+    - ase >=3.23.0,<3.31.0
     - h5py >=3.6.0,<3.17.0
     - semantikon >=0.0.17,<1.5.0
     - pint >=0.23,<=0.25.3
